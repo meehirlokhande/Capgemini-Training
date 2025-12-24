@@ -11,7 +11,7 @@ class StringConverter
         return input.ToUpper();
     }
 
-    public string ConvertString(string input,bool toLower)
+    public string ConvertString(string input, bool toLower)
     {
         if (toLower)
         {
@@ -20,22 +20,22 @@ class StringConverter
         return input;
     }
 
-    public string ConvertString(string input,int toTitleCase)
+    public string ConvertString(string input, int toTitleCase)
     {
         if (string.IsNullOrEmpty(input))
         {
             return input;
         }
 
-        string[] words = input.ToLower().Split(' ');;
-        for(int i = 0; i < words.Length; i++)
+        string[] words = input.ToLower().Split(' '); ;
+        for (int i = 0; i < words.Length; i++)
         {
-            if(words[i].Length > 0)
+            if (words[i].Length > 0)
             {
                 words[i] = char.ToUpper(words[i][0]) + words[i].Substring(1);
             }
 
-            
+
         }
         return string.Join(" ", words);
     }
